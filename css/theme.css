@@ -1,0 +1,126 @@
+/* ===================================
+   THEME ENGINE V3
+=================================== */
+
+:root{
+
+    --theme-transition:300ms cubic-bezier(.4,0,.2,1);
+
+}
+
+/* ==========================
+   THEME TOGGLE
+========================== */
+
+.navbar-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+#theme-toggle{
+
+    width:44px;
+
+    height:44px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    background:rgba(255,255,255,.08);
+
+    color:#fff;
+
+    font-size:18px;
+
+    transition:
+        transform var(--theme-transition),
+        background var(--theme-transition),
+        box-shadow var(--theme-transition),
+        color var(--theme-transition);
+
+}
+
+#theme-toggle:hover{
+
+    transform:rotate(180deg) scale(1.08);
+
+    background:color-mix(in srgb,var(--color-primary) 18%,transparent);
+
+    box-shadow:var(--glow-primary);
+
+}
+
+#theme-toggle:active{
+
+    transform:scale(.92);
+
+}
+
+/* ==========================
+   GLOBAL THEME TRANSITION
+========================== */
+
+body,
+.navbar,
+.navbar-container,
+.project-card,
+.skill-card,
+.info-card,
+.stat-card,
+.journey-content,
+.contact-card,
+.footer,
+.btn,
+.project-links a,
+.project-tech span,
+.profile-card{
+
+    transition:
+
+        background-color var(--theme-transition),
+
+        border-color var(--theme-transition),
+
+        color var(--theme-transition),
+
+        box-shadow var(--theme-transition),
+
+        transform .3s ease;
+
+}
+
+/* ==========================
+   PROFILE GLOW
+========================== */
+
+.profile-card{
+
+    border:3px solid var(--color-primary);
+
+}
+
+/* ==========================
+   ACTIVE LINK
+========================== */
+
+.nav-links a.active,
+
+.mobile-menu a.active{
+
+    color:var(--color-primary);
+
+}

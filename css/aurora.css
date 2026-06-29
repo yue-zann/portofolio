@@ -1,0 +1,41 @@
+/* ===================================
+   AURORA BACKGROUND
+=================================== */
+
+body{
+
+    position:relative;
+
+    isolation:isolate;
+
+}
+
+body{
+
+    position: relative;
+
+    background: var(--color-background);
+
+}
+
+body::before{
+
+    content:"";
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background:
+        radial-gradient(circle at 20% 20%, var(--aurora-1), transparent 45%),
+        radial-gradient(circle at 80% 30%, var(--aurora-2), transparent 45%),
+        radial-gradient(circle at 50% 80%, var(--aurora-3), transparent 55%);
+
+    filter: blur(110px);
+
+    animation: auroraMove 22s ease-in-out infinite alternate;
+}

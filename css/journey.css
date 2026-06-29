@@ -1,0 +1,93 @@
+/* ===================================
+   JOURNEY
+=================================== */
+
+.journey{
+
+    padding:100px 0;
+
+}
+
+.journey-list{
+
+    max-width:900px;
+
+    margin:0 auto;
+
+}
+
+.journey-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:20px;
+
+    padding:20px 0;
+
+}
+
+.journey-icon{
+
+    flex-shrink:0;
+
+    font-size:2rem;
+
+}
+
+.journey-content{
+
+    width:100%;
+
+    padding:20px;
+
+    background:var(--color-surface);
+
+    border:1px solid var(--color-border);
+
+    border-radius:var(--radius-lg);
+
+    transition:var(--transition-normal);
+
+}
+
+.journey-content:hover{
+
+    border-color:var(--color-primary);
+
+    box-shadow:var(--glow-primary);
+
+    transform:translateY(-4px);
+
+}
+
+.journey-content h3{
+
+    margin-bottom:10px;
+
+    color:var(--color-text);
+
+}
+
+.journey-content p{
+
+    color:var(--color-text-secondary);
+
+    line-height:1.7;
+
+}
+
+.journey-line{
+
+    width:2px;
+
+    height:40px;
+
+    margin-left:15px;
+
+    background:var(--color-primary);
+
+    opacity:.35;
+
+}

@@ -1,0 +1,259 @@
+/* ===================================
+   YUE ZANN PORTFOLIO DESIGN SYSTEM
+=================================== */
+
+:root {
+
+    /* ==========================
+       COLORS
+    ========================== */
+
+    --color-primary: #DC143C;
+    --color-primary-hover: #C11236;
+
+    --color-background: #0A0A0A;
+    --color-surface: #111111;
+    --color-surface-light: #181818;
+
+    --color-border: #252525;
+
+    --color-text: #FFFFFF;
+    --color-text-secondary: #A0A0A0;
+
+    --color-success: #22C55E;
+    --color-warning: #F59E0B;
+
+    /* ==========================
+   AURORA COLORS
+========================== */
+
+--aurora-1: rgba(220,20,60,.18);
+--aurora-2: rgba(176,16,48,.15);
+--aurora-3: rgba(255,255,255,.05);
+
+    /* ==========================
+       GRADIENTS
+    ========================== */
+
+    --gradient-primary:
+        linear-gradient(
+            135deg,
+            #DC143C 0%,
+            #B01030 100%
+        );
+
+    /* ==========================
+       TYPOGRAPHY
+    ========================== */
+
+    --font-primary:
+        "Poppins",
+        sans-serif;
+
+    --font-secondary:
+        "Inter",
+        sans-serif;
+
+    /* Font Sizes */
+
+    --fs-xs: 0.75rem;
+    --fs-sm: 0.875rem;
+    --fs-md: 1rem;
+    --fs-lg: 1.125rem;
+    --fs-xl: 1.25rem;
+    --fs-2xl: 1.5rem;
+    --fs-3xl: 2rem;
+    --fs-4xl: 3rem;
+    --fs-5xl: 4rem;
+
+    /* Font Weight */
+
+    --fw-regular: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+
+    /* ==========================
+       SPACING
+    ========================== */
+
+    --space-xs: 0.5rem;
+    --space-sm: 0.75rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 3rem;
+    --space-3xl: 4rem;
+    --space-4xl: 6rem;
+
+    /* ==========================
+       CONTAINER
+    ========================== */
+
+    --container-width: 1200px;
+    --section-padding: 100px;
+
+    /* ==========================
+       BORDER RADIUS
+    ========================== */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+    --radius-xl: 24px;
+    --radius-full: 999px;
+
+    /* ==========================
+       SHADOWS
+    ========================== */
+
+    --shadow-sm:
+        0 4px 12px rgba(0, 0, 0, 0.20);
+
+    --shadow-md:
+        0 8px 24px rgba(0, 0, 0, 0.30);
+
+    --shadow-lg:
+        0 15px 40px rgba(0, 0, 0, 0.40);
+
+/* ==========================
+   GLOW EFFECTS
+========================== */
+
+--glow-color: 220, 20, 60;
+
+--glow-primary:
+    0 0 20px rgba(var(--glow-color), 0.25);
+
+--glow-primary-strong:
+    0 0 35px rgba(var(--glow-color), 0.45);
+
+    /* ==========================
+       TRANSITIONS
+    ========================== */
+
+    --transition-fast: 0.2s ease;
+    --transition-normal: 0.3s ease;
+    --transition-slow: 0.5s ease;
+
+}
+
+@media (max-width: 768px){
+
+    .nav-links{
+
+        display: none;
+
+    }
+
+    .menu-btn{
+
+        display: block;
+
+    }
+
+    .navbar-container{
+
+        padding: 0 1rem;
+
+    }
+
+}
+@media (max-width: 768px){
+
+    .hero-container{
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+    .hero-description{
+
+        margin: auto auto 2rem;
+
+    }
+
+    .hero-buttons{
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+    }
+
+    .profile-card{
+
+        width: 280px;
+
+        height: 340px;
+
+    }
+
+    .hero-title{
+
+        font-size: 2.8rem;
+
+    }
+
+}
+/* ==========================
+   OCEAN
+========================== */
+
+body.theme-ocean{
+
+    --color-primary:#3B82F6;
+    --color-primary-hover:#2563EB;
+
+    --gradient-primary:
+        linear-gradient(135deg,#3B82F6,#60A5FA);
+
+    --glow-primary:
+        0 0 20px rgba(59,130,246,.30);
+
+    --glow-primary-strong:
+        0 0 35px rgba(59,130,246,.45);
+
+}
+
+/* ==========================
+   PURPLE
+========================== */
+
+body.theme-purple{
+
+    --color-primary:#A855F7;
+    --color-primary-hover:#9333EA;
+
+    --gradient-primary:
+        linear-gradient(135deg,#A855F7,#C084FC);
+
+    --glow-primary:
+        0 0 20px rgba(168,85,247,.30);
+
+    --glow-primary-strong:
+        0 0 35px rgba(168,85,247,.45);
+
+}
+
+/* ==========================
+   GRAY
+========================== */
+
+body.theme-gray{
+
+    --color-primary:#9CA3AF;
+    --color-primary-hover:#6B7280;
+
+    --gradient-primary:
+        linear-gradient(135deg,#9CA3AF,#D1D5DB);
+
+    --glow-primary:
+        0 0 20px rgba(156,163,175,.30);
+
+    --glow-primary-strong:
+        0 0 35px rgba(156,163,175,.45);
+
+}

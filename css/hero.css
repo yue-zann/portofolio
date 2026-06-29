@@ -1,0 +1,219 @@
+/* ===================================
+   HERO
+=================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    padding-top:120px;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.hero-container{
+
+    width:90%;
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    align-items:center;
+
+    gap:4rem;
+
+}
+
+.hero-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.hero-subtitle{
+
+    color:var(--color-primary);
+
+    font-size:var(--fs-lg);
+
+    margin-bottom:1rem;
+
+}
+
+.hero-title{
+
+    font-size:var(--fs-5xl);
+
+    font-weight:var(--fw-bold);
+
+    line-height:1.1;
+
+    margin-bottom:1rem;
+
+}
+
+.hero-tagline{
+
+    font-size:var(--fs-2xl);
+
+    color:var(--color-text);
+
+    margin-bottom:1.5rem;
+
+}
+
+.hero-description{
+
+    color:var(--color-text-secondary);
+
+    line-height:1.8;
+
+    max-width:550px;
+
+    margin-bottom:2rem;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:1rem;
+
+}
+
+.btn{
+
+    padding:14px 28px;
+
+    border-radius:var(--radius-full);
+
+    font-weight:var(--fw-semibold);
+
+    transition:var(--transition-normal);
+
+}
+
+.btn-primary{
+
+    background:var(--gradient-primary);
+
+    color:white;
+
+    box-shadow:var(--glow-primary);
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:var(--glow-primary-strong);
+
+}
+
+.btn-secondary{
+
+    border:1px solid var(--color-border);
+
+    color:white;
+
+}
+
+.btn-secondary:hover{
+
+    border-color:var(--color-primary);
+
+}
+
+.hero-image{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.profile-wrapper{
+
+    display:inline-flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.profile-card{
+
+    position: relative;
+
+    width: 380px;
+    height: 380px;
+
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    border: 3px solid var(--color-primary);
+
+    box-shadow: var(--glow-primary-strong);
+
+    animation:
+        floating 5s ease-in-out infinite,
+        glowPulse 3s ease-in-out infinite;
+
+}
+
+.profile-video{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    border-radius:50%;
+
+}
+
+.profile-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+.profile-status{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-top:14px;
+
+    text-align:center;
+
+}
